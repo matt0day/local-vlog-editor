@@ -1,0 +1,16 @@
+# Only source and documentation belong in GitHub.
+.venv/
+.tools/
+models/
+Raw Videos/
+Music/
+Assets/
+Analysis/
+Output/
+Previews/
+__pycache__/
+*.pyc
+.env*
+local.json
+*.egg-info/
+.pytest_cache/

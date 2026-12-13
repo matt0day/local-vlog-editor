@@ -1,0 +1,8 @@
+faster-whisper>=1.2,<2
+av==16.0.1
+opencv-python-headless>=4.10,<5
+scenedetect>=0.6.7,<0.7
+librosa>=0.11,<0.12
+opentimelineio>=0.17,<0.19
+nvidia-cublas-cu12>=12,<13
+nvidia-cudnn-cu12>=9,<10
